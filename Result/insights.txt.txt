@@ -1,0 +1,60 @@
+Key Insights
+1. Technology is the most profitable category
+What we see: Technology leads both sales and profit (highest bars).
+Why it matters: Strong margin products — scale here for quick profit gains.
+Action: Increase inventory and marketing focus for top tech SKUs; consider premium bundles.
+Validate: Track Month-over-Month (MoM) share of total profit for Technology.
+
+2. Office Supplies generate high sales but slightly lower profit than Technology
+What we see: High sales volume but lower per-unit profit vs Technology.
+Why it matters: High revenue driver but margin pressure may reduce net returns.
+Action: Audit top-selling Office SKUs for pricing or cost issues; reduce promo frequency on low-margin items.
+Validate: Monitor gross margin % for top 10 Office SKUs weekly.
+
+3. Furniture has decent sales but low profitability
+What we see: Noticeable sales for Furniture but much lower profit bars.
+Why it matters: Could be due to high shipping/return costs, discounts, or low margins.
+Action: Re-negotiate supplier terms, test adjusted pricing, or reduce heavy-discount campaigns.
+Validate: Compare average discount and return rate for Furniture vs other categories.
+
+4. West region is the most profitable; South & Central lag
+What we see: Region bar chart shows West > East > South/Central in profit.
+Why it matters: Regional performance differences indicate market potential and operational inefficiencies.
+Action: Allocate more marketing/stock to West; investigate logistics/cost issues in South and Central.
+Validate: Track profit per shipment and average delivery cost by region.
+
+5. New York City & Los Angeles are top city-level profit contributors
+What we see: Top-10 Cities bar chart — NYC and LA on top.
+Why it matters: These cities are priority markets for expansion, premium offerings, or targeted campaigns.
+Action: Run city-targeted promotions, premium product placements, or localized ads.
+Validate: Measure campaign ROI and incremental profit lift in those cities.
+
+6. Discounts negatively correlate with profit (scatter plot)
+What we see: Scatter shows downward trend — higher discounts → lower profit points.
+Why it matters: Discounting strategy might be eroding margins without proportional volume benefits.
+Action: Introduce rules: cap discounts for certain SKUs, A/B test discounts to measure elasticity.
+Validate: A/B test results: incremental sales lift vs profit change; track profit per discounted order.
+
+7. Seasonal spike in sales around year-end, but profit doesn’t increase proportionally
+What we see: Line chart peaks in Nov–Dec for Sales; Profit rises less or flattens.
+Why it matters: Heavy holiday discounting/fulfillment costs reduce profitability.
+Action: Optimize holiday promotions (bundle vs discount), improve fulfillment efficiency during peak.
+Validate: Compare holiday period Gross Margin % year-over-year and average order profit.
+
+8. Some states show high sales but low profit margin (cost or discount issue)
+What we see: Filled map + tooltips reveal states with high Sales but low Profit Margin.
+Why it matters: Hidden costs (shipping/returns) or promotional intensity could be causing low margins.
+Action: Drill down per-state shipping/return costs and promo frequency; adjust pricing or fulfillment strategy.
+Validate: Track profit margin by state after changes and shipping cost per order.
+
+9. A small number of SKUs/customers drive disproportionate profit
+What we see: Pareto likely: top 20% SKUs/customers contribute ~80% of profit (can be inferred from treemap / bar charts).
+Why it matters: Prioritize these high-impact SKUs/customers for retention and promotion.
+Action: Build a top-SKU program: priority stock, premium support, targeted upsell.
+Validate: Share of total profit from top 20% SKUs over time.
+
+10. Outliers (high discount but unexpectedly high profit) exist — investigate exceptions
+What we see: A few scatter points may be high discount + high profit (if present).
+Why it matters: Could indicate bundled sales, B2B orders, or data issues (mis-entries).
+Action: Drill down to order-level detail for outliers and document causes (bundle, bulk orders, errors).
+Validate: Create an outlier report and confirm via order logs or CRM.
